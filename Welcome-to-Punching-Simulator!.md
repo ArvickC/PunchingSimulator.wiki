@@ -1,1 +1,0 @@
-Here you will find all the information on the plugin!
