@@ -4,4 +4,4 @@ To get to the un-relased page, click [here](https://github.com/ArvickC/PunchingS
 
 Once you have the file, you can put it in your `/plugins/` folder in your server. Once you have done that, launch your server and your good to go!
 
-If you have any questions, click [here](https://github.com/ArvickC/PunchingSimulator/issues/new)! Thank you :D
+If you have any questions, click [here](https://github.com/ArvickC/PunchingSimulator/wiki/How-to-report-an-issue)! Thank you :D
